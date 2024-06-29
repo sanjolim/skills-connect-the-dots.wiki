@@ -1,2 +1,2 @@
-Welcome to the skills-connect-the-dots wiki!
+# first Commit
 This project is about fundaments on Github and Git
